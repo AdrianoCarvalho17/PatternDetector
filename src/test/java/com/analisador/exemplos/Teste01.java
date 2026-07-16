@@ -1,5 +1,5 @@
 // ==========================================
-// Arquivo: FactoryMethod.java
+// Arquivo: Teste01.java
 // Código para teste adaptado e retirado do material do Professor Ricardo
 // ==========================================
 
@@ -60,7 +60,7 @@ class ServicoNotificacao {
     }
 }
 
-public class FactoryMethod01 {
+public class Teste01 {
 
     public static void main(String[] args) {
 

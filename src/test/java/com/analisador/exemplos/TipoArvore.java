@@ -35,13 +35,10 @@ class Arvore {
 }
 
 class FabricaArvore {
-    // A estrutura de Cache/Pool que o nosso detector vai encontrar
     private static Map<String, TipoArvore> tipos = new HashMap<>();
 
     public static TipoArvore getTipo(String tipo) {
-        // A interação com o Map
         if (!tipos.containsKey(tipo)) {
-            // A instanciação ('new') dentro do método
             tipos.put(tipo,
                 new TipoArvore(
                     tipo,

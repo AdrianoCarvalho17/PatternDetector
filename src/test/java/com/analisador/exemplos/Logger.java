@@ -1,17 +1,17 @@
 // ==========================================
-// Arquivo: Singleton01.java
+// Arquivo: Logger.java
 // Código para teste adptado e retirado do material do Professor Ricardo
 // ==========================================
 
 package com.analisador.exemplos;
 
-public class Singleton01 {
+public class Logger {
 
-    private static Singleton01 instancia = new Singleton01();
-    private Singleton01() {
+    private static Logger instancia = new Logger();
+    private Logger() {
     }
 
-    public static Singleton01 getInstancia() {
+    public static Logger getInstancia() {
         return instancia;
     }
 

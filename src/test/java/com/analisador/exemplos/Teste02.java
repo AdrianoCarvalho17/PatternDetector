@@ -1,30 +1,30 @@
 // ==========================================
-// Arquivo: Singleton02.java
+// Arquivo: Teste02.java
 // Código para teste retirado do site refactoring.guru sobre 
 // padrão de projeto singleton
 // ==========================================
 
 package com.analisador.exemplos;
 
-public final class Singleton02 {
+public final class Teste02 {
 
-    private static volatile Singleton02 instance;
+    private static volatile Teste02 instance;
 
     public String value;
 
-    private Singleton02(String value) {
+    private Teste02(String value) {
         this.value = value;
     }
 
-    public static Singleton02 getInstance(String value) {
+    public static Teste02 getInstance(String value) {
 
-        Singleton02 result = instance;
+        Teste02 result = instance;
         if (result != null) {
             return result;
         }
-        synchronized(Singleton02.class) {
+        synchronized(Teste02.class) {
             if (instance == null) {
-                instance = new Singleton02(value);
+                instance = new Teste02(value);
             }
             return instance;
         }
